@@ -42,7 +42,7 @@ export function Hero() {
         </div>
 
         {/* Right Column: Real 3D WebGL Moon spinning infinitely 360° with zero blink */}
-        <div className="relative flex items-center justify-center lg:col-span-6 lg:justify-end">
+        <div className="relative order-first flex items-center justify-center lg:order-none lg:col-span-6 lg:justify-end">
           <SpinningMoon />
         </div>
       </div>

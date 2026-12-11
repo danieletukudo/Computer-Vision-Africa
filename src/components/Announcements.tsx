@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Image from "next/image";
 import {
   ArrowUpRight,
@@ -422,10 +422,17 @@ export function Announcements() {
   const [tab, setTab] = useState<Tab>("announcements");
   const [modalIdx, setModalIdx] = useState<number | null>(null);
   const [pageStart, setPageStart] = useState(0);
+  const scrollRef = useRef<HTMLDivElement>(null);
+
+  const scrollMobile = (dir: -1 | 1) => {
+    const el = scrollRef.current;
+    if (!el) return;
+    const step = Math.round(el.clientWidth * 0.84);
+    el.scrollBy({ left: dir * step, behavior: "smooth" });
+  };
 
   const items = tab === "announcements" ? announcementItems : pastEventItems;
   const VISIBLE = 3;
-  const visibleItems = items.slice(pageStart, pageStart + VISIBLE);
   const canPrevPage = pageStart > 0;
   const canNextPage = pageStart + VISIBLE < items.length;
   const activeItem = modalIdx !== null ? items[modalIdx] : null;
@@ -463,7 +470,7 @@ export function Announcements() {
             </h2>
           </div>
 
-          <div className="inline-flex items-center gap-1 rounded-full border border-white/25 bg-black/55 p-1.5 backdrop-blur-md">
+          <div className="relative z-20 inline-flex items-center gap-1 rounded-full border border-white/25 bg-black/55 p-1.5 backdrop-blur-md">
             <button
               type="button"
               onClick={() => {
@@ -471,7 +478,7 @@ export function Announcements() {
                 setPageStart(0);
                 setModalIdx(null);
               }}
-              className={`rounded-full px-5 py-2 text-xs font-semibold tracking-wide transition-all ${
+              className={`cursor-pointer touch-manipulation rounded-full px-5 py-2 text-xs font-semibold tracking-wide transition-all ${
                 tab === "announcements"
                   ? "bg-white text-black shadow-sm"
                   : "text-white/80 hover:text-white"
@@ -486,7 +493,7 @@ export function Announcements() {
                 setPageStart(0);
                 setModalIdx(null);
               }}
-              className={`rounded-full px-5 py-2 text-xs font-semibold tracking-wide transition-all ${
+              className={`cursor-pointer touch-manipulation rounded-full px-5 py-2 text-xs font-semibold tracking-wide transition-all ${
                 tab === "past"
                   ? "bg-white text-black shadow-sm"
                   : "text-white/80 hover:text-white"
@@ -499,19 +506,25 @@ export function Announcements() {
 
         {/* Single-Row 3-Card Showcase with Left/Right Arrows */}
         <div className="relative mt-12">
+          {/* Mobile: horizontally scrollable row of all items. Desktop: 3-column grid paged by pageStart. */}
           <div
-            className={
-              visibleItems.length === 1
-                ? "mx-auto grid max-w-md grid-cols-1 gap-6"
-                : "grid gap-6 md:grid-cols-3"
-            }
+            ref={scrollRef}
+            className={`-mx-6 flex snap-x snap-proximity gap-4 overflow-x-auto px-6 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:snap-none md:gap-6 md:overflow-visible md:px-0 md:pb-0 ${
+              items.length === 1
+                ? "justify-center md:mx-auto md:max-w-md md:grid-cols-1"
+                : "md:grid-cols-3"
+            }`}
           >
-            {visibleItems.map((item, idx) => (
+            {items.map((item, index) => {
+              const inPage = index >= pageStart && index < pageStart + VISIBLE;
+              return (
               <button
                 key={item.id}
                 type="button"
-                onClick={() => setModalIdx(pageStart + idx)}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-white/20 bg-black/65 text-left backdrop-blur-md transition-all hover:border-white/50 hover:bg-black/75 focus:outline-none"
+                onClick={() => setModalIdx(index)}
+                className={`group flex w-[82%] shrink-0 cursor-pointer touch-manipulation snap-center flex-col overflow-hidden rounded-2xl border border-white/20 bg-black/65 text-left backdrop-blur-md transition-all hover:border-white/50 hover:bg-black/75 focus:outline-none md:w-auto md:shrink ${
+                  inPage ? "" : "md:hidden"
+                }`}
               >
                 {/* Tall Image Preview Area */}
                 <div className="relative h-60 w-full overflow-hidden bg-black/80">
@@ -552,12 +565,40 @@ export function Announcements() {
                   </div>
                 </div>
               </button>
-            ))}
+              );
+            })}
           </div>
 
-          {/* Row Navigation Arrows when more than 3 items exist */}
+          {/* Mobile Scroll Arrows when more than 1 item exists */}
+          {items.length > 1 && (
+            <div className="mt-5 flex items-center justify-between md:hidden">
+              <span className="font-mono text-xs text-white/65">
+                Swipe or tap arrows ({items.length})
+              </span>
+              <div className="flex items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => scrollMobile(-1)}
+                  className="inline-flex h-10 w-10 cursor-pointer touch-manipulation items-center justify-center rounded-full border border-white/30 bg-black/60 text-white transition-all hover:border-white hover:bg-white hover:text-black"
+                  aria-label="Scroll previous events"
+                >
+                  <ChevronLeft className="h-5 w-5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scrollMobile(1)}
+                  className="inline-flex h-10 w-10 cursor-pointer touch-manipulation items-center justify-center rounded-full border border-white/30 bg-black/60 text-white transition-all hover:border-white hover:bg-white hover:text-black"
+                  aria-label="Scroll next events"
+                >
+                  <ChevronRight className="h-5 w-5" />
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* Row Navigation Arrows (desktop only) when more than 3 items exist */}
           {items.length > VISIBLE && (
-            <div className="mt-7 flex items-center justify-between">
+            <div className="mt-7 hidden items-center justify-between md:flex">
               <span className="font-mono text-xs text-white/65">
                 Showing {pageStart + 1}–{Math.min(pageStart + VISIBLE, items.length)} of{" "}
                 {items.length}
