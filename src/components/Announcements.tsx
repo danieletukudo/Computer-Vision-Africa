@@ -499,7 +499,13 @@ export function Announcements() {
 
         {/* Single-Row 3-Card Showcase with Left/Right Arrows */}
         <div className="relative mt-12">
-          <div className="grid gap-6 md:grid-cols-3">
+          <div
+            className={
+              visibleItems.length === 1
+                ? "mx-auto grid max-w-md grid-cols-1 gap-6"
+                : "grid gap-6 md:grid-cols-3"
+            }
+          >
             {visibleItems.map((item, idx) => (
               <button
                 key={item.id}
