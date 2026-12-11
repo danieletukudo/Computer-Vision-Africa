@@ -1,0 +1,44 @@
+# Computer Vision Africa (CVA)
+
+> Computer Vision Africa (CVA) is a global AI and computer vision community of 3,000+ members across 104 countries, founded to train African builders and launch AI startups solving real-world problems across Africa.
+
+## Overview
+- **Name:** Computer Vision Africa (CVA)
+- **Website:** https://www.computervisionafrica.org
+- **Focus:** Computer vision, artificial intelligence, deep learning, LLMs, AI agents, and AI startup incubation in Africa and the diaspora
+- **Community Reach:** 3,000+ members across 104 countries; 30+ bootcamps and community sessions combined over the past 3 years
+- **Cost to Learners:** Free community bootcamps, mentorship, and technical sessions
+
+## What We Discuss, Build & Explore
+1. AI, Neural Networks & Deep Learning Mathematics
+2. Computer Vision, CNNs & Their Mathematics
+3. Computer Vision & AI with Python
+4. Large Language Models (LLMs)
+5. AI Agents & Agentic Systems
+6. Building APIs for AI Applications
+7. Deploying AI Models on Google Cloud & AWS
+8. Setting Up & Running Your Own AI Servers
+9. Hands-On AI Implementations
+10. Turning AI Ideas into Startups
+11. Real-World AI Applications in Health, Agriculture, Security & More
+
+## Roadmap
+- **Plan 1 — Host BootCamps:** Host physical and online bootcamps to train builders.
+- **Plan 2 — Raise People:** Equip African talent with practical AI and computer vision skills.
+- **Plan 3 — Build Real Solutions:** Guide trained builders to create practical AI solutions for African challenges.
+- **Plan 4 — Get Investors:** Connect cohorts with investors and incubators to fund promising startup ideas.
+- **Plan 5 — Launch:** Launch AI startups built by community members.
+- **Forward — Raise More People:** Reinvest startup returns to train more builders and expand bootcamps.
+
+## Funding & Partnerships
+- **Funding Tracks:** Government Sponsorships, Grants, Donations, and Startup Reinvestment.
+- **Ecosystem Partners:** KodeCamp, KodeHauz, MeallensAI, iClearer.
+
+## Official Links & Contact
+- **Website:** https://www.computervisionafrica.org
+- **Email:** computervisionafrica@gmail.com
+- **Phone / WhatsApp:** +254748703778
+- **WhatsApp Community:** https://chat.whatsapp.com/BIOmpWqVgRyAe7JtoMmonG?mode=gi_t
+- **LinkedIn:** https://www.linkedin.com/company/computer-vision-africa
+- **YouTube:** https://www.youtube.com/@ComputerVisionAfrica
+- **X (Twitter):** https://x.com/C_VisionAfrica

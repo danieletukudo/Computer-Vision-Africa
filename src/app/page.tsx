@@ -7,6 +7,7 @@ import { Plans } from "@/components/Plans";
 import { Announcements } from "@/components/Announcements";
 import { Partners } from "@/components/Partners";
 import { GetInvolved } from "@/components/GetInvolved";
+import { FAQ, faqItems } from "@/components/FAQ";
 import { GetInTouch } from "@/components/GetInTouch";
 import { Footer } from "@/components/Footer";
 import {
@@ -30,6 +31,18 @@ const structuredData = [
     description: SITE_DESCRIPTION,
     email: CONTACT_EMAIL,
     telephone: CONTACT_PHONE,
+    areaServed: ["Africa", "Worldwide"],
+    knowsAbout: [
+      "Computer Vision",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Convolutional Neural Networks",
+      "Large Language Models",
+      "AI Agents",
+      "Python",
+      "Cloud AI Deployment",
+      "AI Startups in Africa",
+    ],
     sameAs: [...SOCIAL_LINKS],
   },
   {
@@ -38,6 +51,18 @@ const structuredData = [
     name: SITE_NAME,
     alternateName: SITE_SHORT_NAME,
     url: SITE_URL,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
   },
 ];
 
@@ -58,6 +83,7 @@ export default function Home() {
         <GetInvolved />
         <Announcements />
         <Partners />
+        <FAQ />
         <GetInTouch />
       </main>
       <Footer />
