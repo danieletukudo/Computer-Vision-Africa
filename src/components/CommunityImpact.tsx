@@ -4,14 +4,18 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
 function useCountUp(target: number, active: boolean, duration = 1800) {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(target);
+  const hasAnimatedRef = useRef(false);
 
   useEffect(() => {
     if (!active) {
-      setCount(0);
+      if (hasAnimatedRef.current) {
+        setCount(0);
+      }
       return;
     }
 
+    hasAnimatedRef.current = true;
     let startTime: number | null = null;
     let rafId: number;
 

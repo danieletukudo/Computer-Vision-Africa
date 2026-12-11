@@ -20,10 +20,14 @@ export function Navbar() {
     <header className="relative z-50 bg-black text-white">
       <div className="flex w-full items-center justify-between px-6 py-2.5 md:px-12 lg:px-14">
         {/* Left: Logo */}
-        <a href="#" className="flex shrink-0 items-center group">
+        <a
+          href="#"
+          aria-label="Computer Vision Africa home"
+          className="flex shrink-0 items-center group"
+        >
           <Image
             src="/logo-dark.png"
-            alt="Computer Vision Africa"
+            alt="Computer Vision Africa logo"
             width={240}
             height={80}
             priority
@@ -32,7 +36,10 @@ export function Navbar() {
         </a>
 
         {/* Nav Links starting close to the logo */}
-        <nav className="hidden flex-1 items-center justify-start gap-7 pl-8 lg:flex xl:gap-10 xl:pl-10">
+        <nav
+          aria-label="Primary navigation"
+          className="hidden flex-1 items-center justify-start gap-7 pl-8 lg:flex xl:gap-10 xl:pl-10"
+        >
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -86,7 +93,7 @@ export function Navbar() {
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center justify-center rounded-sm border border-white/30 px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.15em] text-white"
             >
-              Join Community — 1,000+
+              Join Community — 3,000+
             </a>
           </div>
         </div>

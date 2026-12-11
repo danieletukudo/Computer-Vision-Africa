@@ -57,7 +57,7 @@ export function WhatWeDo() {
       {/* Background image kept sharp and unblurred */}
       <Image
         src="/what-we-do-bg.webp"
-        alt="What We Build and Explore at Computer Vision Africa"
+        alt="Computer vision object detection bounding boxes identifying vehicles, bicycles, and pedestrians"
         fill
         unoptimized
         className="object-cover object-center"

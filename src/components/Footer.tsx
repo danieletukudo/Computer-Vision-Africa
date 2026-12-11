@@ -4,10 +4,14 @@ export function Footer() {
   return (
     <footer className="bg-black px-6 py-12 text-white md:px-14 lg:px-20">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 sm:flex-row">
-        <a href="#" className="flex items-center">
+        <a
+          href="#"
+          aria-label="Computer Vision Africa home"
+          className="flex items-center"
+        >
           <Image
             src="/logo-dark.png"
-            alt="Computer Vision Africa"
+            alt="Computer Vision Africa logo"
             width={180}
             height={60}
             className="h-10 w-auto object-contain mix-blend-lighten"

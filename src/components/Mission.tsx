@@ -10,7 +10,7 @@ export function Mission() {
       {/* Full-bleed African hackathon background photograph, kept sharp */}
       <Image
         src="/mission-hackathon.jpg"
-        alt="African AI Builders at Hackathon"
+        alt="African AI and computer vision builders collaborating at a hackathon"
         fill
         unoptimized
         className="object-cover object-center"

@@ -63,7 +63,7 @@ export function Partners() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={logo.src}
-                alt={logo.name}
+                alt={`${logo.name} — Computer Vision Africa partner logo`}
                 className="max-h-20 w-auto max-w-full object-contain"
               />
             </div>

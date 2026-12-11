@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_SHORT_NAME,
+  SITE_URL,
+} from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -12,15 +18,59 @@ const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
 });
 
+const pageTitle = `${SITE_NAME} (${SITE_SHORT_NAME}) — Computer Vision & AI Startups in Africa`;
+
 export const metadata: Metadata = {
-  title: "Computer Vision Africa (CVA) — Building Africa's Next Generation of AI Startups",
-  description:
-    "Computer Vision Africa empowers African innovators with free AI & Computer Vision training, mentorship, and startup incubation to solve real African problems.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: pageTitle,
+    template: `%s | ${SITE_NAME}`,
+  },
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  keywords: [
+    "Computer Vision Africa",
+    "CVA",
+    "computer vision in Africa",
+    "AI startups in Africa",
+    "African AI community",
+    "computer vision bootcamps Africa",
+    "deep learning Africa",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  icons: {
+    icon: "/logo.png",
+    apple: "/logo.png",
+  },
   openGraph: {
-    title: "Computer Vision Africa (CVA)",
-    description:
-      "Be part of building Africa's next generation of AI startups. 1,000+ global members, targeting 100 AI startups solving African problems.",
+    title: pageTitle,
+    description: SITE_DESCRIPTION,
+    url: `${SITE_URL}/`,
+    siteName: SITE_NAME,
+    locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/hero-bg.jpg",
+        width: 1280,
+        height: 720,
+        alt: "Computer Vision Africa — Building Africa's next generation of AI startups and talent",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@C_VisionAfrica",
+    creator: "@C_VisionAfrica",
+    title: pageTitle,
+    description: SITE_DESCRIPTION,
+    images: ["/hero-bg.jpg"],
   },
 };
 

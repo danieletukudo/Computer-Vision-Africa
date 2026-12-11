@@ -177,9 +177,9 @@ export function Announcements() {
         {/* Header + 2-Tab Pill Switcher */}
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div>
-            <p className="font-display text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl lg:text-5xl">
+            <h2 className="font-display text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl lg:text-5xl">
               Announcements &amp; Past Events
-            </p>
+            </h2>
           </div>
 
           <div className="inline-flex items-center gap-1 rounded-full border border-white/25 bg-black/55 p-1.5 backdrop-blur-md">
