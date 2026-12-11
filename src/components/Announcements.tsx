@@ -60,6 +60,46 @@ Big thank you to our sponsors iClearer and MealLensAI.`,
     ctaHref: "https://lnkd.in/dFKQ7nnr",
     external: true,
   },
+  {
+    id: "ann-2",
+    tag: "Milestone",
+    date: "25 Jan – 2 Apr 2027",
+    title: "CVA 1.0 Reaches 2,700+ Registrations from 80+ Countries",
+    summary: `🎉 Exciting Announcement!
+
+We’re thrilled to share that our upcoming 3-Month FREE AI Bootcamp (CVA 1.0) has received 2,700+ registrations from 80+ countries around the world in just 3 days!
+
+If you haven't registered yet, don't miss out on this opportunity!
+
+Topics to Be Covered:
+1. 🧠 AI, Neural Networks and Deep Learning Mathematics
+2. 👁️ Computer Vision and CNN Mathematics
+3. 🐍 Computer Vision and AI with Python
+4. 🤖 Large Language Models (LLMs)
+5. 🧩 AI Agents
+6. ⚙️ Writing APIs for AI
+7. ☁️ Deploying AI Models on Google Cloud and AWS
+8. 🖥️ Setting Up Your Own AI Servers
+
+📅 Bootcamp Dates: January 25 – April 2, 2027
+⏳ Application Deadline: January 20, 2027
+
+🔗 REGISTER HERE:
+https://forms.gle/NWeiZxiYfGhGkbpc6
+
+Join our community: https://chat.whatsapp.com/BIOmpWqVgRyAe7JtoMmonG?mode=gi_t
+
+Don't miss out, and don't let your friends miss out either.
+Share this announcement with someone who should be part of CVA 1.0!
+
+Computer Vision Africa (CVA) 🚀
+
+#ComputerVisionAfrica #CVA10 #AIBootc`,
+    image: "/events/cva-1-0-registrations.jpg",
+    ctaLabel: "Register Now",
+    ctaHref: "https://forms.gle/NWeiZxiYfGhGkbpc6",
+    external: true,
+  },
 ];
 
 const WHATSAPP_COMMUNITY_URL =
