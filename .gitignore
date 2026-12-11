@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# env files
+.env
+.env.*
+
+# applicant personal data (never publish)
+RSVP*Form*.csv
+RSVP*Form*.csv.zip
+
+# misc
+.DS_Store
+*.log
