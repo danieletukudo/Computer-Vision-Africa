@@ -13,6 +13,9 @@ import { Footer } from "@/components/Footer";
 import {
   CONTACT_EMAIL,
   CONTACT_PHONE,
+  FOUNDER_NAME,
+  FOUNDING_DATE,
+  FOUNDING_LOCATION,
   SITE_DESCRIPTION,
   SITE_NAME,
   SITE_SHORT_NAME,
@@ -29,9 +32,25 @@ const structuredData = [
     url: SITE_URL,
     logo: `${SITE_URL}/logo.png`,
     description: SITE_DESCRIPTION,
+    founder: {
+      "@type": "Person",
+      name: FOUNDER_NAME,
+    },
+    foundingDate: FOUNDING_DATE,
+    foundingLocation: {
+      "@type": "Place",
+      name: FOUNDING_LOCATION,
+    },
     email: CONTACT_EMAIL,
     telephone: CONTACT_PHONE,
-    areaServed: ["Africa", "Worldwide"],
+    areaServed: [
+      "Africa",
+      "Nigeria",
+      "Ghana",
+      "Kenya",
+      "Rwanda",
+      "Worldwide",
+    ],
     knowsAbout: [
       "Computer Vision",
       "Artificial Intelligence",

@@ -31,10 +31,16 @@ export const metadata: Metadata = {
   keywords: [
     "Computer Vision Africa",
     "CVA",
+    "Daniel Etukudo",
     "computer vision in Africa",
+    "AI communities in Africa",
+    "AI companies in Africa",
     "AI startups in Africa",
+    "100 AI startups Africa",
     "African AI community",
     "computer vision bootcamps Africa",
+    "AI bootcamps Nigeria Ghana Kenya Rwanda",
+    "Lagos AI community",
     "deep learning Africa",
   ],
   alternates: {

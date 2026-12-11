@@ -27,110 +27,391 @@ const announcementItems: FeedItem[] = [
   {
     id: "ann-1",
     tag: "Bootcamp",
-    date: "Now Open",
-    title: "Next Computer Vision & AI Bootcamp Cohort",
-    summary:
-      "Community onboarding is open for builders across Africa and the diaspora. Free hands-on training in Computer Vision, LLMs, and AI Agents to build real startups.",
-    image: "/events/page8_img1.jpeg",
-    ctaLabel: "Join WhatsApp Channel",
-    ctaHref: "https://bit.ly/47GDF1Q",
+    date: "25 Jan – 2 Apr 2027",
+    title: "CVA 1.0 — Intensive 3-Month Free AI Bootcamp",
+    summary: `🎉 Exciting Announcement!
+
+We’re thrilled to share that Computer Vision Africa is hosting a free 3-month AI Bootcamp — from AI math to Computer Vision, LLMs, AI Agents, and deploying AI models in the cloud! 🚀
+
+This program is designed to help you gain hands-on experience in AI, machine learning, computer vision, LLMs, AI Agents, and hosting AI models, guided by industry mentors passionate about building Africa’s next generation of AI innovators.
+
+What You’ll Learn at Computer Vision Africa:
+1. 🧠 AI, Neural Networks & Deep Learning Mathematics
+2. 👁️ Computer Vision, CNNs & Their Mathematics
+3. 🐍 Computer Vision and AI with Python
+4. 🤖 Large Language Models (LLMs)
+5. 🧩 AI Agents and Agentic Systems
+6. ⚙️ Building APIs for AI Applications
+7. ☁️ Deploying AI Models on Google Cloud and AWS
+8. 🖥️ Setting Up and Running Your Own AI Servers
+9. 🛠️ Hands-on AI Implementations
+10. How to turn your AI ideas into startups 🚀
+11. Real-world AI applications in health, agriculture, and security 🌍
+
+📅 Duration: 3 months (25th Jan – 2nd April 2027)
+💰 Cost: Free
+🎯 Who can join: Anyone passionate about AI and innovation
+👉 Register before Jan 21st, 2027: https://lnkd.in/dFKQ7nnr
+👥 Join our community: https://lnkd.in/eN8qzGSc
+
+Big thank you to our sponsors iClearer and MealLensAI.`,
+    image: "/events/cva-1-0-bootcamp.png",
+    ctaLabel: "Register Before Jan 21, 2027",
+    ctaHref: "https://lnkd.in/dFKQ7nnr",
     external: true,
-  },
-  {
-    id: "ann-2",
-    tag: "Call for Hosts",
-    date: "Ongoing",
-    title: "Physical Venue Partners & Local Assistants",
-    summary:
-      "We are expanding physical bootcamps and meetups across Nigeria, Ghana, Kenya, Rwanda, and beyond. Have a physical space or want to co-host in your city?",
-    image: "/events/page9_img1.jpeg",
-    ctaLabel: "Offer a Venue",
-    ctaHref: "#get-involved",
-  },
-  {
-    id: "ann-3",
-    tag: "Startups",
-    date: "100 Startups Goal",
-    title: "Investors & Incubators — Back CVA Cohorts",
-    summary:
-      "Teams trained in CVA bootcamps are building real AI solutions for healthcare, agriculture, security, and infrastructure. Connect with us to mentor or fund cohorts.",
-    image: "/events/page10_img1.jpeg",
-    ctaLabel: "Partner With Us",
-    ctaHref: "#get-involved",
   },
 ];
 
+const WHATSAPP_COMMUNITY_URL =
+  "https://chat.whatsapp.com/BIOmpWqVgRyAe7JtoMmonG?mode=gi_t";
+
 const pastEventItems: FeedItem[] = [
   {
-    id: "past-1",
-    tag: "Past Event",
-    date: "Community Session",
-    title: "Computer Vision & AI Technical Bootcamp",
+    id: "past-29",
+    tag: "Workshop",
+    date: "12 Sep 2026",
+    title: "Advanced Machine Learning Workshop: From Model Building to Deployment",
     summary:
-      "Hands-on technical session equipping African builders with foundational and applied Computer Vision skills alongside global speakers.",
-    image: "/events/page4_img1.jpeg",
+      "Joint Zindi × Computer Vision Africa workshop hosted by Zindi Ambassador Elvis K.A. Nkrumah and facilitated by Daniel Etukudo, walking builders from ML model training through production deployment.",
+    image: "/events/past/event-29.png",
     ctaLabel: "Join Next Session",
-    ctaHref: "https://bit.ly/47GDF1Q",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
     external: true,
   },
   {
-    id: "past-2",
-    tag: "Past Event",
-    date: "Community Session",
-    title: "Applied AI & Real-World Problem Solving",
+    id: "past-30",
+    tag: "Career Session",
+    date: "5 Sep 2026",
+    title: "Navigating the UK Global Talent Visa Pathway: No Sponsor Needed",
     summary:
-      "Interactive workshop guiding community members from AI concepts to building practical prototypes targeting African challenges.",
-    image: "/events/page5_img1.jpeg",
+      "Interactive session with Chidozie Managwu (Founder, TalentHacked & AI Engineer, UK) and Daniel Etukudo guiding African AI engineers through the UK Global Talent Visa pathway.",
+    image: "/events/past/event-30.png",
     ctaLabel: "Join Next Session",
-    ctaHref: "https://bit.ly/47GDF1Q",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
     external: true,
   },
   {
-    id: "past-3",
-    tag: "Past Event",
-    date: "Community Session",
-    title: "Global Mentors & Engineering Deep Dive",
+    id: "past-27",
+    tag: "Bootcamp",
+    date: "9–11 Jul 2026",
+    title: "LLM Engineering From Beginning to Production",
     summary:
-      "Live mentorship and code walkthrough hosted with engineers from the US, Europe, India, and Nigeria.",
-    image: "/events/page6_img1.jpeg",
+      "Three-day hands-on bootcamp led by Daniel Etukudo covering Large Language Model engineering, workflows, and taking LLM applications from prototype to production.",
+    image: "/events/past/event-27.png",
     ctaLabel: "Join Next Session",
-    ctaHref: "https://bit.ly/47GDF1Q",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
     external: true,
   },
   {
-    id: "past-4",
-    tag: "Past Event",
-    date: "Community Session",
-    title: "CVA Community Builder Showcase",
+    id: "past-23",
+    tag: "Bootcamp",
+    date: "20–27 Apr 2026",
+    title: "Intensive 1-Week Free AI and Computer Vision Bootcamp",
     summary:
-      "Showcasing community-built AI projects and connecting computer vision engineers with software developers.",
-    image: "/events/page6_img2.jpeg",
+      "Free one-week intensive bootcamp covering AI and deep learning math, computer vision math, Python implementations, neural networks, CNNs, and collaborative builder projects.",
+    image: "/events/past/event-23.png",
     ctaLabel: "Join Next Session",
-    ctaHref: "https://bit.ly/47GDF1Q",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
     external: true,
   },
   {
-    id: "past-5",
-    tag: "Past Event",
-    date: "Masterclass",
-    title: "Computer Vision Masterclass Series",
+    id: "past-31",
+    tag: "Hands-On Session",
+    date: "30 Mar 2026",
+    title: "Run AI Coding & Automation Assistants Locally Using Ollama (On CPU)",
     summary:
-      "Free community masterclass introducing deep learning, object detection, and deployment workflows.",
-    image: "/events/page7_img1.jpeg",
+      "Practical session with Daniel Etukudo demonstrating how to run Claude-Code, Cursor, and OpenClaw locally using Ollama on CPU with zero API costs.",
+    image: "/events/past/event-31.png",
     ctaLabel: "Join Next Session",
-    ctaHref: "https://bit.ly/47GDF1Q",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
     external: true,
   },
   {
-    id: "past-6",
-    tag: "Past Event",
-    date: "Masterclass",
-    title: "AI Engineering & Startup Ideation",
+    id: "past-32",
+    tag: "Hands-On Session",
+    date: "27 Jan 2026",
+    title: "Getting Started with AI Agents in LangGraph (2026 Cohort)",
     summary:
-      "Session focused on identifying high-impact local problems and turning AI models into scalable African startups.",
-    image: "/events/page7_img2.jpeg",
+      "Beginner-friendly hands-on session with AI Engineer Felix Ibeamaka and host Daniel Etukudo on building agentic AI workflows with LangGraph.",
+    image: "/events/past/event-32.png",
     ctaLabel: "Join Next Session",
-    ctaHref: "https://bit.ly/47GDF1Q",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-18",
+    tag: "Hands-On Session",
+    date: "5 Sep 2025",
+    title: "Getting Started with AI Agents in LangGraph",
+    summary:
+      "Interactive beginner workshop with Felix Ibeamaka and Daniel Etukudo introducing graph-based AI agents, state management, and tool-calling with LangGraph.",
+    image: "/events/past/event-18.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-17",
+    tag: "Hands-On Session",
+    date: "1 Sep 2025",
+    title: "From Code to Cloud: Deploying LLM Models with Flask",
+    summary:
+      "Step-by-step live coding session led by Daniel Etukudo showing builders how to wrap Large Language Models in Flask APIs and deploy them to the cloud.",
+    image: "/events/past/event-17.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-25",
+    tag: "Partnership",
+    date: "4-Month Track",
+    title: "Computer Vision Africa × KodeCamp 5X AI Bootcamp",
+    summary:
+      "Partnership between Computer Vision Africa and KodeCamp to run a dedicated 4-month Computer Vision AI track inside the KodeCamp 5X AI Bootcamp.",
+    image: "/events/past/event-25.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-28",
+    tag: "Ecosystem",
+    date: "Rwanda",
+    title: "CVA Meets the Advisor to the Minister of ICT of Rwanda",
+    summary:
+      "Computer Vision Africa representatives met with the Advisor to the Minister of ICT of Rwanda at the Digital Transformation Center Rwanda to discuss AI talent and ecosystem collaboration.",
+    image: "/events/past/event-28.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-21",
+    tag: "In-Person Event",
+    date: "Uganda",
+    title: "Getting into Artificial Intelligence for Solving Issues in Uganda",
+    summary:
+      "In-person session in Uganda organized by Mugabe Edwin and Ndabazi Francis Kanuga featuring Daniel Etukudo as guest speaker on applying AI to local challenges.",
+    image: "/events/past/event-21.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-19",
+    tag: "Weekly Clinic",
+    date: "Every Monday",
+    title: "Debugging Your AI Projects",
+    summary:
+      "Recurring weekly community debugging and Q&A clinic hosted by Daniel Etukudo and Felix Ibeamaka to help builders troubleshoot real AI and ML codebases.",
+    image: "/events/past/event-19.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-10",
+    tag: "Weekly Clinic",
+    date: "Every Monday",
+    title: "Debugging Your Computer Vision Projects",
+    summary:
+      "Weekly live troubleshooting clinic with Daniel Etukudo helping African computer vision engineers debug datasets, training pipelines, and model inference.",
+    image: "/events/past/event-10.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-20",
+    tag: "Tutorial",
+    date: "21 Dec 2024",
+    title: "Create Flask APIs for AI Models, Dockerize & Host on Trafico Africa",
+    summary:
+      "Joint Trafico Africa × CVA tutorial with Mauricio Doniz (CEO, Trafico Africa, Cambridge PhD) and Daniel Etukudo covering Flask APIs, Docker containers, and cloud hosting.",
+    image: "/events/past/event-20.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-16",
+    tag: "Webinar",
+    date: "23 Nov 2024",
+    title: "From the 70's to the Future: Evolution of Programming, Tech & the Internet",
+    summary:
+      "CVA webinar featuring Daniel Macmullan (Founder & Senior Software Engineer at Focus, USA) and Daniel Etukudo tracing decades of software engineering evolution.",
+    image: "/events/past/event-16.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-14",
+    tag: "Webinar",
+    date: "9 Nov 2024",
+    title: "From Classical CV to Vision-Language Models — A Short Story of Computer Vision",
+    summary:
+      "Deep-dive webinar with Johannes Kolbe (AI Engineer at Celebrate Company & Hugging Face Fellow, Germany) and Daniel Etukudo exploring the shift from classical CV to VLMs.",
+    image: "/events/past/event-14.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-15",
+    tag: "Webinar",
+    date: "26 Oct 2024",
+    title: "LLM Agents From Scratch to Project (Including Live Demo)",
+    summary:
+      "Technical webinar and live demo with Tariq Jamil (Founder & Principal ML Engineer at TensorDot, Pakistan) and Daniel Etukudo building LLM agents from scratch.",
+    image: "/events/past/event-15.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-03",
+    tag: "Q&A Session",
+    date: "27 Apr 2024",
+    title: "Q&A in Computer Vision, AI & Building AI Startups",
+    summary:
+      "Interactive community Q&A and networking session with Dan Peter (Computer Vision & AI Engineer, USA) and Daniel Etukudo focused on breaking into AI and launching startups.",
+    image: "/events/past/event-03.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-11",
+    tag: "Webinar",
+    date: "12 Apr 2024",
+    title: "Getting Started into Computer Vision and AI",
+    summary:
+      "Foundational webinar featuring Isabella Bicalho Frazeto (Computer Vision & AI Specialist at Aix-Marseille University, France) and Daniel Etukudo.",
+    image: "/events/past/event-11.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-02",
+    tag: "Hands-On Webinar",
+    date: "8 Apr 2024",
+    title: "Training Custom Object Detection Models with YOLOv8",
+    summary:
+      "Hands-on computer vision webinar with Joel Nadar (Computer Vision & AI Engineer, India) and Daniel Etukudo on dataset preparation and training custom YOLOv8 detectors.",
+    image: "/events/past/event-02.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-13",
+    tag: "Bootcamp",
+    date: "2–24 Mar 2024",
+    title: "1-Month Free Computer Vision and ML Bootcamp",
+    summary:
+      "Month-long weekend bootcamp co-hosted with AMA Kings Tech Hub and DalensAI featuring 8 ML and Computer Vision instructors including Daniel Etukudo, Dan Peter, Felix Nanor, and Igata John.",
+    image: "/events/past/event-13.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-07",
+    tag: "Community Session",
+    date: "11 Nov 2023",
+    title: "Machine Learning and Computer Vision & Its Uses",
+    summary:
+      "Cross-continental technical session with ML Engineer Pradeep Selvaraj and Daniel Etukudo exploring real-world applications of machine learning and computer vision.",
+    image: "/events/past/event-07.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-08",
+    tag: "Bootcamp",
+    date: "15–17 Sep 2023",
+    title: "3-Day Intro to Machine Learning with TensorFlow Bootcamp",
+    summary:
+      "Three-day hands-on bootcamp led by Daniel Etukudo and ML Engineer Chigo Huzaifa where participants built and trained an image recognition model using TensorFlow.",
+    image: "/events/past/event-08.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-06",
+    tag: "Bootcamp",
+    date: "13–14 Sep 2023",
+    title: "2-Day Intro to Machine Learning: Build & Deploy a House Price Predictor",
+    summary:
+      "End-to-end Python ML bootcamp with Kafayat Ibrahim, Oluwatobi Victor, and host Daniel Etukudo taking learners from data preprocessing to deploying a live ML model.",
+    image: "/events/past/event-06.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-01",
+    tag: "Bootcamp",
+    date: "28 Aug – 1 Sep 2023",
+    title: "5-Day Python Programming Bootcamp: Learn Python for Machine Learning",
+    summary:
+      "Five-day daily bootcamp led by Daniel Etukudo and Python Engineer Victor Jacob teaching core Python programming tailored for machine learning.",
+    image: "/events/past/event-01.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-12",
+    tag: "Bootcamp",
+    date: "5 Aug 2023",
+    title: "ML for Everyone: Machine Learning Basics and Its Types (Day 3)",
+    summary:
+      "Community bootcamp session with ML Engineer Hassaan Huzaifa and host Daniel Etukudo breaking down supervised, unsupervised, and core machine learning paradigms.",
+    image: "/events/past/event-12.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-04",
+    tag: "Bootcamp",
+    date: "15 Jul 2023",
+    title: "5 Days of Mathematics for ML & CV: Vectors (Day 1)",
+    summary:
+      "Foundational mathematics bootcamp session with ML Engineer Adesope Adewale and host Daniel Etukudo covering vectors for machine learning and computer vision.",
+    image: "/events/past/event-04.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-09",
+    tag: "Bootcamp",
+    date: "14 Jul 2023",
+    title: "5 Days Python for ML & CV: Intro to Python (Day 1)",
+    summary:
+      "Kickoff session of the 5-day Python series with Daniel Etukudo and Data Scientist Prisca Ezeyinwa introducing Python fundamentals for aspiring AI engineers.",
+    image: "/events/past/event-09.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
+    external: true,
+  },
+  {
+    id: "past-05",
+    tag: "Seminar",
+    date: "8 Jul 2023",
+    title: "Computer Vision & Machine Learning: What You Need to Know to Get Started",
+    summary:
+      "One of CVA's very first community seminars, featuring Igata John (CEO & Founder, Quantum Innovation Technologies) and host Daniel Etukudo.",
+    image: "/events/past/event-05.png",
+    ctaLabel: "Join Next Session",
+    ctaHref: WHATSAPP_COMMUNITY_URL,
     external: true,
   },
 ];
@@ -350,7 +631,7 @@ export function Announcements() {
             </div>
 
             {/* Right: Full Details & Action */}
-            <div className="flex flex-col justify-between p-6 md:col-span-5 md:p-8">
+            <div className="flex max-h-[45vh] flex-col justify-between overflow-y-auto p-6 md:col-span-5 md:max-h-[90vh] md:p-8">
               <div>
                 <div className="flex items-center gap-3">
                   <span className="rounded-full bg-white px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-black">
@@ -366,7 +647,7 @@ export function Announcements() {
                   {activeItem.title}
                 </h3>
 
-                <p className="mt-4 text-sm leading-relaxed text-white/80">
+                <p className="mt-4 whitespace-pre-line text-sm leading-relaxed text-white/80">
                   {activeItem.summary}
                 </p>
               </div>

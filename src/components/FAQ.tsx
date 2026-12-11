@@ -20,6 +20,16 @@ export const faqItems = [
       "Computer Vision Africa has grown to 3,000+ members and applicants across 104 countries worldwide, with 30+ bootcamps and technical community sessions hosted over the past 3 years.",
   },
   {
+    question: "Who founded Computer Vision Africa and how did it start?",
+    answer:
+      "Computer Vision Africa was founded by AI engineer Daniel Etukudo. It began in July 2023 in Lagos, Nigeria as a small WhatsApp group hosting free AI and computer vision sessions with speakers from the US, Europe, India, and Nigeria. After growing to 400 members in four months, it formally expanded and became Computer Vision Africa in March 2024.",
+  },
+  {
+    question: "Where does Computer Vision Africa operate and what is its startup goal?",
+    answer:
+      "CVA connects 3,000+ members across 104 countries worldwide and is expanding physical bootcamps and meetups across Nigeria, Ghana, Kenya, Rwanda, and beyond. Our goal is to launch 100 AI startups solving real African problems in healthcare, agriculture, security, and infrastructure.",
+  },
+  {
     question: "How can organizations, sponsors, or investors partner with CVA?",
     answer:
       "Sponsors, grant partners, physical venue hosts, incubators, investors, and volunteer speakers can reach out through the Get in Touch section on this page, email computervisionafrica@gmail.com, or message +254 748 703 778 on WhatsApp.",
