@@ -2,16 +2,24 @@
   "name": "cva",
   "version": "1.0.0",
   "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/danieletukudo/cva#readme",
+  "bugs": {
+    "url": "https://github.com/danieletukudo/cva/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danieletukudo/cva.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
   "dependencies": {
     "@types/three": "^0.187.0",
     "cobe": "^2.2.0",

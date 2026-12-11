@@ -8,7 +8,7 @@ const navLinks = [
   { label: "Mission", href: "#mission" },
   { label: "Impact", href: "#impact" },
   { label: "Plans", href: "#plans" },
-  { label: "Updates & Events", href: "#announcements" },
+  { label: "Announcements & Events", href: "#announcements" },
   { label: "Partners", href: "#partners" },
   { label: "Get Involved", href: "#get-involved" },
 ];
@@ -47,7 +47,7 @@ export function Navbar() {
         {/* Right: Outlined SpaceX-style status/CTA box */}
         <div className="hidden shrink-0 items-center gap-4 lg:flex">
           <a
-            href="https://bit.ly/47GDF1Q"
+            href="https://chat.whatsapp.com/BIOmpWqVgRyAe7JtoMmonG?mode=gi_t"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-4 rounded-sm border border-white/25 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:border-white hover:bg-white hover:text-black"
@@ -81,7 +81,7 @@ export function Navbar() {
               </a>
             ))}
             <a
-              href="https://bit.ly/47GDF1Q"
+              href="https://chat.whatsapp.com/BIOmpWqVgRyAe7JtoMmonG?mode=gi_t"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center justify-center rounded-sm border border-white/30 px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.15em] text-white"

@@ -24,7 +24,7 @@ export function Footer() {
             WhatsApp
           </a>
           <a
-            href="https://www.youtube.com/@TechFromDan"
+            href="https://www.youtube.com/@ComputerVisionAfrica"
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors hover:text-white"
@@ -32,7 +32,7 @@ export function Footer() {
             YouTube
           </a>
           <a
-            href="https://www.linkedin.com/search/results/all/?keywords=Daniel%20Etukudo"
+            href="https://www.linkedin.com/company/computer-vision-africa"
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors hover:text-white"
@@ -40,12 +40,32 @@ export function Footer() {
             LinkedIn
           </a>
           <a
-            href="https://x.com/etukudodaniel4"
+            href="https://x.com/C_VisionAfrica"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-white"
+          >
+            Instagram
+          </a>
+          <a
+            href="https://x.com/C_VisionAfrica"
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors hover:text-white"
           >
             X / Twitter
+          </a>
+          <a
+            href="mailto:computervisionafrica@gmail.com"
+            className="transition-colors hover:text-white"
+          >
+            computervisionafrica@gmail.com
+          </a>
+          <a
+            href="tel:+254748703778"
+            className="transition-colors hover:text-white"
+          >
+            +254 748 703 778
           </a>
         </div>
 

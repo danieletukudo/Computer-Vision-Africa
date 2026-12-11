@@ -1,8 +1,5 @@
-"use client";
-
-import { useState, type FormEvent } from "react";
 import Image from "next/image";
-import { ArrowRight, CheckCircle2, X } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const fundingTracks = [
   {
@@ -35,27 +32,7 @@ const fundingTracks = [
   },
 ];
 
-const roles = [
-  "Sponsor / Grant Partner",
-  "Physical Venue Host",
-  "Incubator / Investor",
-  "Volunteer / Speaker",
-];
-
 export function GetInvolved() {
-  const [modalOpen, setModalOpen] = useState(false);
-  const [selectedRole, setSelectedRole] = useState(roles[0]);
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [message, setMessage] = useState("");
-  const [submitted, setSubmitted] = useState(false);
-
-  function handleSubmit(e: FormEvent) {
-    e.preventDefault();
-    if (!name.trim() || !email.trim()) return;
-    setSubmitted(true);
-  }
-
   return (
     <section
       id="get-involved"
@@ -112,140 +89,18 @@ export function GetInvolved() {
             ))}
           </ol>
 
-          {/* Get in Touch Button -> Opens Popup Modal */}
+          {/* Get in Touch Button -> Scrolls to Get in Touch section */}
           <div className="mt-8">
-            <button
-              type="button"
-              onClick={() => setModalOpen(true)}
+            <a
+              href="#contact"
               className="group inline-flex items-center gap-3 rounded-full border border-white/40 bg-black/50 px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-white backdrop-blur-sm transition-all hover:border-white hover:bg-white hover:text-black"
             >
               <span>Get in Touch</span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </button>
+            </a>
           </div>
         </div>
       </div>
-
-      {/* Popup Contact Modal */}
-      {modalOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-md"
-          onClick={() => setModalOpen(false)}
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-lg rounded-3xl border border-white/20 bg-[#0d0f12] p-7 text-white shadow-2xl sm:p-9"
-          >
-            <button
-              type="button"
-              onClick={() => setModalOpen(false)}
-              className="absolute top-5 right-5 rounded-full border border-white/20 bg-black/70 p-2 text-white transition-colors hover:bg-white hover:text-black"
-              aria-label="Close modal"
-            >
-              <X className="h-4 w-4" />
-            </button>
-
-            {submitted ? (
-              <div className="py-8 text-center">
-                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-400">
-                  <CheckCircle2 className="h-6 w-6" />
-                </div>
-                <h3 className="mt-4 font-display text-2xl font-bold text-white">
-                  Thank you, {name}!
-                </h3>
-                <p className="mt-2 text-sm text-white/75">
-                  We received your interest as a{" "}
-                  <strong className="text-white">{selectedRole}</strong> and
-                  will reach out to{" "}
-                  <strong className="text-white">{email}</strong>.
-                </p>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSubmitted(false);
-                    setName("");
-                    setEmail("");
-                    setMessage("");
-                    setModalOpen(false);
-                  }}
-                  className="mt-6 rounded-full bg-white px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-black hover:opacity-90"
-                >
-                  Done
-                </button>
-              </div>
-            ) : (
-              <>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/60">
-                  Fuel the Mission
-                </p>
-                <h3 className="mt-1 font-display text-2xl font-bold uppercase tracking-tight text-white">
-                  Get in Touch
-                </h3>
-                <p className="mt-1.5 text-xs text-white/70">
-                  Sponsor a bootcamp, offer a physical venue, mentor builders,
-                  or back CVA startups.
-                </p>
-
-                <form onSubmit={handleSubmit} className="mt-6 space-y-4">
-                  <div className="flex flex-wrap gap-2">
-                    {roles.map((role) => (
-                      <button
-                        key={role}
-                        type="button"
-                        onClick={() => setSelectedRole(role)}
-                        className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors ${
-                          selectedRole === role
-                            ? "border-white bg-white text-black"
-                            : "border-white/20 bg-transparent text-white/75 hover:border-white/50 hover:text-white"
-                        }`}
-                      >
-                        {role}
-                      </button>
-                    ))}
-                  </div>
-
-                  <div className="grid gap-3.5 sm:grid-cols-2">
-                    <input
-                      id="name"
-                      type="text"
-                      required
-                      value={name}
-                      onChange={(e) => setName(e.target.value)}
-                      placeholder="Full Name"
-                      className="w-full rounded-xl border border-white/20 bg-black/60 px-4 py-3 text-sm text-white placeholder-white/40 outline-none transition-colors focus:border-white"
-                    />
-                    <input
-                      id="email"
-                      type="email"
-                      required
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="Email Address"
-                      className="w-full rounded-xl border border-white/20 bg-black/60 px-4 py-3 text-sm text-white placeholder-white/40 outline-none transition-colors focus:border-white"
-                    />
-                  </div>
-
-                  <textarea
-                    id="message"
-                    rows={3}
-                    value={message}
-                    onChange={(e) => setMessage(e.target.value)}
-                    placeholder="How would you like to collaborate? (Optional)"
-                    className="w-full rounded-xl border border-white/20 bg-black/60 px-4 py-3 text-sm text-white placeholder-white/40 outline-none transition-colors focus:border-white"
-                  />
-
-                  <button
-                    type="submit"
-                    className="w-full rounded-full bg-white px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-black transition-opacity hover:opacity-90"
-                  >
-                    Submit Interest
-                  </button>
-                </form>
-              </>
-            )}
-          </div>
-        </div>
-      )}
     </section>
   );
 }

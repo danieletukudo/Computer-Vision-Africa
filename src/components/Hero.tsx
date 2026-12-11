@@ -8,7 +8,7 @@ export function Hero() {
         {/* Left Column: SpaceX-inspired bold uppercase editorial typography */}
         <div className="z-10 lg:col-span-6">
           <h1 className="font-display text-4xl font-bold uppercase leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Building Africa&apos;s next-gen AI startups and talent.
+            Building Africa&apos;s next-gen of AI startups and talent.
           </h1>
 
           <p className="mt-6 max-w-lg text-sm leading-relaxed text-white/75 sm:text-base">
@@ -31,7 +31,7 @@ export function Hero() {
             </a>
 
             <a
-              href="https://bit.ly/47GDF1Q"
+              href="https://chat.whatsapp.com/BIOmpWqVgRyAe7JtoMmonG?mode=gi_t"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-white/70 transition-colors hover:text-white"
