@@ -100,6 +100,65 @@ Computer Vision Africa (CVA) 🚀
     ctaHref: "https://forms.gle/NWeiZxiYfGhGkbpc6",
     external: true,
   },
+  {
+    id: "ann-3",
+    tag: "Sponsorship",
+    date: "25 Jan – 2 Apr 2027",
+    title: "Call for Sponsors & Partners for CVA 1.0",
+    summary: `🚀 CALL FOR SPONSORS & PARTNERS FOR (CVA 1.0)
+
+Africa's next generation of AI innovators is being built, and we want you to be part of the journey!
+
+Computer Vision Africa is inviting organizations, companies, institutions, and individuals to sponsor or partner with us for our upcoming 3-Month FREE AI Bootcamp (CVA 1.0), running from January 25 to April 2, 2027.
+
+With over 3,000 participants expected from across Africa and beyond, this is an opportunity to support AI education, connect with emerging AI talents, increase your organization's visibility, and contribute to building Africa's AI ecosystem.
+
+What makes CVA 1.0 special?
+
+Participants will receive practical, hands-on training across the AI ecosystem, covering:
+
+🧠 AI, Neural Networks & Deep Learning Mathematics
+👁️ Computer Vision & CNNs
+🐍 AI Development with Python
+🤖 Large Language Models (LLMs)
+🧩 AI Agents & Agentic Systems
+⚙️ Building APIs for AI Applications
+☁️ Deploying AI Models on Google Cloud & AWS
+🖥️ Setting Up and Running AI Servers
+🚀 Turning AI Ideas into Startups
+
+Why Sponsor or Partner with Us?
+
+By supporting CVA 1.0, you can:
+
+• Reach and connect with 3,000+ aspiring AI engineers, developers, researchers, and innovators.
+• Showcase your brand to a growing international AI community.
+• Support accessible, practical AI education across Africa.
+• Connect with emerging talents and potential future collaborators.
+• Contribute to building a stronger African AI ecosystem.
+
+We welcome partnerships and sponsorships in various forms, including financial support, cloud credits, computing resources, software tools, mentorship, learning resources, and other forms of collaboration.
+
+Let's work together to make AI education accessible and empower the next generation of African innovators!
+
+📅 Bootcamp: January 25 – April 2, 2027
+🌍 Participants: 3,000+
+💰 Participation: 100% FREE
+
+Interested in sponsoring or partnering with us?
+
+📧 Email: computervisionafrica@gmail.com
+📱 WhatsApp: +254 748 703 778
+
+Let's build the future of AI in Africa, together! 🌍🚀
+
+Computer Vision Africa (CVA)
+
+#ComputerVisionAfrica #CVA10 #AISponsorship #Partnerships #AIinAfrica #ArtificialIntelligence #MachineLearning #TechEducation #AfricaTech`,
+    image: "/events/cva-1-0-sponsors.jpg",
+    ctaLabel: "Partner With Us",
+    ctaHref: "#contact",
+  },
 ];
 
 const WHATSAPP_COMMUNITY_URL =
