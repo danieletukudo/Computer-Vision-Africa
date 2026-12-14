@@ -25,82 +25,6 @@ type FeedItem = {
 
 const announcementItems: FeedItem[] = [
   {
-    id: "ann-1",
-    tag: "Bootcamp",
-    date: "25 Jan – 2 Apr 2027",
-    title: "CVA 1.0 — Intensive 3-Month Free AI Bootcamp",
-    summary: `🎉 Exciting Announcement!
-
-We’re thrilled to share that Computer Vision Africa is hosting a free 3-month AI Bootcamp — from AI math to Computer Vision, LLMs, AI Agents, and deploying AI models in the cloud! 🚀
-
-This program is designed to help you gain hands-on experience in AI, machine learning, computer vision, LLMs, AI Agents, and hosting AI models, guided by industry mentors passionate about building Africa’s next generation of AI innovators.
-
-What You’ll Learn at Computer Vision Africa:
-1. 🧠 AI, Neural Networks & Deep Learning Mathematics
-2. 👁️ Computer Vision, CNNs & Their Mathematics
-3. 🐍 Computer Vision and AI with Python
-4. 🤖 Large Language Models (LLMs)
-5. 🧩 AI Agents and Agentic Systems
-6. ⚙️ Building APIs for AI Applications
-7. ☁️ Deploying AI Models on Google Cloud and AWS
-8. 🖥️ Setting Up and Running Your Own AI Servers
-9. 🛠️ Hands-on AI Implementations
-10. How to turn your AI ideas into startups 🚀
-11. Real-world AI applications in health, agriculture, and security 🌍
-
-📅 Duration: 3 months (25th Jan – 2nd April 2027)
-💰 Cost: Free
-🎯 Who can join: Anyone passionate about AI and innovation
-👉 Register before Jan 21st, 2027: https://lnkd.in/dFKQ7nnr
-👥 Join our community: https://lnkd.in/eN8qzGSc
-
-Big thank you to our sponsors iClearer and MealLensAI.`,
-    image: "/events/cva-1-0-bootcamp.png",
-    ctaLabel: "Register Before Jan 21, 2027",
-    ctaHref: "https://lnkd.in/dFKQ7nnr",
-    external: true,
-  },
-  {
-    id: "ann-2",
-    tag: "Milestone",
-    date: "25 Jan – 2 Apr 2027",
-    title: "CVA 1.0 Reaches 2,700+ Registrations from 80+ Countries",
-    summary: `🎉 Exciting Announcement!
-
-We’re thrilled to share that our upcoming 3-Month FREE AI Bootcamp (CVA 1.0) has received 2,700+ registrations from 80+ countries around the world in just 3 days!
-
-If you haven't registered yet, don't miss out on this opportunity!
-
-Topics to Be Covered:
-1. 🧠 AI, Neural Networks and Deep Learning Mathematics
-2. 👁️ Computer Vision and CNN Mathematics
-3. 🐍 Computer Vision and AI with Python
-4. 🤖 Large Language Models (LLMs)
-5. 🧩 AI Agents
-6. ⚙️ Writing APIs for AI
-7. ☁️ Deploying AI Models on Google Cloud and AWS
-8. 🖥️ Setting Up Your Own AI Servers
-
-📅 Bootcamp Dates: January 25 – April 2, 2027
-⏳ Application Deadline: January 20, 2027
-
-🔗 REGISTER HERE:
-https://forms.gle/NWeiZxiYfGhGkbpc6
-
-Join our community: https://chat.whatsapp.com/BIOmpWqVgRyAe7JtoMmonG?mode=gi_t
-
-Don't miss out, and don't let your friends miss out either.
-Share this announcement with someone who should be part of CVA 1.0!
-
-Computer Vision Africa (CVA) 🚀
-
-#ComputerVisionAfrica #CVA10 #AIBootc`,
-    image: "/events/cva-1-0-registrations.jpg",
-    ctaLabel: "Register Now",
-    ctaHref: "https://forms.gle/NWeiZxiYfGhGkbpc6",
-    external: true,
-  },
-  {
     id: "ann-3",
     tag: "Sponsorship",
     date: "25 Jan – 2 Apr 2027",
@@ -158,7 +82,83 @@ Computer Vision Africa (CVA)
     image: "/events/cva-1-0-sponsors.jpg",
     ctaLabel: "Partner With Us",
     ctaHref: "#contact",
-  },
+  },,
+  {
+    id: "ann-1",
+    tag: "Bootcamp",
+    date: "25 Jan – 2 Apr 2027",
+    title: "CVA 1.0 — Intensive 3-Month Free AI Bootcamp",
+    summary: `🎉 Exciting Announcement!
+
+We’re thrilled to share that Computer Vision Africa is hosting a free 3-month AI Bootcamp — from AI math to Computer Vision, LLMs, AI Agents, and deploying AI models in the cloud! 🚀
+
+This program is designed to help you gain hands-on experience in AI, machine learning, computer vision, LLMs, AI Agents, and hosting AI models, guided by industry mentors passionate about building Africa’s next generation of AI innovators.
+
+What You’ll Learn at Computer Vision Africa:
+1. 🧠 AI, Neural Networks & Deep Learning Mathematics
+2. 👁️ Computer Vision, CNNs & Their Mathematics
+3. 🐍 Computer Vision and AI with Python
+4. 🤖 Large Language Models (LLMs)
+5. 🧩 AI Agents and Agentic Systems
+6. ⚙️ Building APIs for AI Applications
+7. ☁️ Deploying AI Models on Google Cloud and AWS
+8. 🖥️ Setting Up and Running Your Own AI Servers
+9. 🛠️ Hands-on AI Implementations
+10. How to turn your AI ideas into startups 🚀
+11. Real-world AI applications in health, agriculture, and security 🌍
+
+📅 Duration: 3 months (25th Jan – 2nd April 2027)
+💰 Cost: Free
+🎯 Who can join: Anyone passionate about AI and innovation
+👉 Register before Jan 21st, 2027: https://lnkd.in/dFKQ7nnr
+👥 Join our community: https://lnkd.in/eN8qzGSc
+
+Big thank you to our sponsors iClearer and MealLensAI.`,
+    image: "/events/cva-1-0-bootcamp.png",
+    ctaLabel: "Register Before Jan 21, 2027",
+    ctaHref: "https://lnkd.in/dFKQ7nnr",
+    external: true,
+  },,
+  {
+    id: "ann-2",
+    tag: "Milestone",
+    date: "25 Jan – 2 Apr 2027",
+    title: "CVA 1.0 Reaches 2,700+ Registrations from 80+ Countries",
+    summary: `🎉 Exciting Announcement!
+
+We’re thrilled to share that our upcoming 3-Month FREE AI Bootcamp (CVA 1.0) has received 2,700+ registrations from 80+ countries around the world in just 3 days!
+
+If you haven't registered yet, don't miss out on this opportunity!
+
+Topics to Be Covered:
+1. 🧠 AI, Neural Networks and Deep Learning Mathematics
+2. 👁️ Computer Vision and CNN Mathematics
+3. 🐍 Computer Vision and AI with Python
+4. 🤖 Large Language Models (LLMs)
+5. 🧩 AI Agents
+6. ⚙️ Writing APIs for AI
+7. ☁️ Deploying AI Models on Google Cloud and AWS
+8. 🖥️ Setting Up Your Own AI Servers
+
+📅 Bootcamp Dates: January 25 – April 2, 2027
+⏳ Application Deadline: January 20, 2027
+
+🔗 REGISTER HERE:
+https://forms.gle/NWeiZxiYfGhGkbpc6
+
+Join our community: https://chat.whatsapp.com/BIOmpWqVgRyAe7JtoMmonG?mode=gi_t
+
+Don't miss out, and don't let your friends miss out either.
+Share this announcement with someone who should be part of CVA 1.0!
+
+Computer Vision Africa (CVA) 🚀
+
+#ComputerVisionAfrica #CVA10 #AIBootc`,
+    image: "/events/cva-1-0-registrations.jpg",
+    ctaLabel: "Register Now",
+    ctaHref: "https://forms.gle/NWeiZxiYfGhGkbpc6",
+    external: true,
+  },,
 ];
 
 const WHATSAPP_COMMUNITY_URL =
