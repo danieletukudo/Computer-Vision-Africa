@@ -25,6 +25,51 @@ type FeedItem = {
 
 const announcementItems: FeedItem[] = [
   {
+    id: "ann-4",
+    tag: "Call for Speakers",
+    date: "25 Jan – 2 Apr 2027",
+    title: "Call for Speakers & Mentors for CVA 1.0",
+    summary: `🎉 Exciting Announcement!
+
+Computer Vision Africa is thrilled to officially open its CALL FOR SPEAKERS & MENTORS! 🚀
+
+Want to speak or mentor at our AI Bootcamp with 4,000+ registered participants?
+
+Computer Vision Africa is inviting AI professionals, researchers, engineers and industry experts to share their knowledge and mentor the next generation of AI talent across Africa.
+
+🚀 CVA 1.0 – 3-Month FREE AI Bootcamp
+📅 25 January – 2 April 2027
+
+Topics Include:
+✅ Neural Networks & Deep Learning
+✅ Convolutional Neural Networks (CNNs)
+✅ Computer Vision
+✅ Large Language Models (LLMs)
+✅ AI Agents
+✅ AI APIs & Integration
+✅ Cloud Computing (AWS & GCP, Docker)
+✅ AI Deployment & Server Infrastructure
+
+🌍 Share your knowledge. Inspire 4,000+ aspiring AI engineers. Help shape Africa's AI future!
+
+📝 Apply to speak or mentor:
+https://forms.gle/Xm3x6m4QLHm5WjXq7
+
+📧 computervisionafrica@gmail.com
+🌐 computervisionafrica.org
+📱 WhatsApp: +254 748 703 778
+
+Follow our LinkedIn: https://www.linkedin.com/company/computer-vision-africa/
+
+Organised by @ComputerVisionAfrica
+
+#ComputerVisionAfrica #CVA1 #AI #ArtificialIntelligence #CallForSpeakers #CallForMentors #AfricaTech`,
+    image: "/events/cva-1-0-speakers-mentors.jpg",
+    ctaLabel: "Apply to Speak or Mentor",
+    ctaHref: "https://forms.gle/Xm3x6m4QLHm5WjXq7",
+    external: true,
+  },
+  {
     id: "ann-3",
     tag: "Sponsorship",
     date: "25 Jan – 2 Apr 2027",
@@ -82,7 +127,7 @@ Computer Vision Africa (CVA)
     image: "/events/cva-1-0-sponsors.jpg",
     ctaLabel: "Partner With Us",
     ctaHref: "#contact",
-  },,
+  },
   {
     id: "ann-1",
     tag: "Bootcamp",
@@ -118,7 +163,7 @@ Big thank you to our sponsors iClearer and MealLensAI.`,
     ctaLabel: "Register Before Jan 21, 2027",
     ctaHref: "https://lnkd.in/dFKQ7nnr",
     external: true,
-  },,
+  },
   {
     id: "ann-2",
     tag: "Milestone",
@@ -158,7 +203,7 @@ Computer Vision Africa (CVA) 🚀
     ctaLabel: "Register Now",
     ctaHref: "https://forms.gle/NWeiZxiYfGhGkbpc6",
     external: true,
-  },,
+  },
 ];
 
 const WHATSAPP_COMMUNITY_URL =
