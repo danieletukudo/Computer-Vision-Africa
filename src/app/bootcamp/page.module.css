@@ -1,0 +1,10 @@
+.page {
+  color: #062c24;
+  background: #fafaf8;
+}
+.page [id] { scroll-margin-top: 6rem; }
+.page :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.page section:last-child :global(.text-center) > div > p { justify-content: center; }
+@media (prefers-reduced-motion: reduce) {
+  :global(html):has(.page) { scroll-behavior: auto; }
+}
